@@ -15,12 +15,11 @@ on:
 jobs:
   build-ipa:
     name: Build AlphaRemote (unsigned IPA)
-    # 注意运行器选择（2026-12 实测）：
-    #   · GitHub Free 的【私有】仓库不支持 arm64 macOS 运行器（macos-14 / macos-15 会报
-    #     “The configuration 'macos-14-arm64-us-default' is not supported”，排队 15 分钟后被取消）；
-    #   · x64 的 macos-15-intel / macos-13 可用，但免费队列可能较慢；
-    #   · 如果仓库是【公开】的，用 macos-15 即可（arm64，通常几分钟内出结果）。
-    runs-on: macos-15-intel
+    # 运行器说明（2026-12 实测）：
+    #   · 公开仓库可以直接用 GitHub 官方的 macOS arm64 运行器（macos-15，自带 Xcode 16.x 与 iOS SDK）；
+    #   · 若改回私有仓库，GitHub Free 不支持 arm64 macOS 运行器（报
+    #     “The configuration 'macos-14-arm64-us-default' is not supported”），需改用 macos-15-intel / macos-13。
+    runs-on: macos-15
     timeout-minutes: 60
 
     steps:
