@@ -1,0 +1,437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		043CB3A6E8E1541BEB0C5973 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8518D32C2AB60A9FA25F309B /* GalleryView.swift */; };
+		044EBBBE9102CAFAA3B07F8D /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A66CF8DCFAD7D0241AB378A /* ConnectView.swift */; };
+		058A346B18E80FAD5D42D56B /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F98E4F6FC238E15F0163BAC /* LogView.swift */; };
+		2706F9BC94659027CBA4C815 /* SonyProperty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D581875FF807ECD3AB8897 /* SonyProperty.swift */; };
+		2E84720A1F96917B72985F80 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0135FFFBA2F1D27A38BC03D6 /* PhotoLibrarySaver.swift */; };
+		4799AD44617DA37D21A4D3D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9A94152D3D9492E605098D3 /* Assets.xcassets */; };
+		4F03BE18CDA4A3C15BEE4DA2 /* PTPDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00897DEA3BC28B9E85A11402 /* PTPDeviceInfo.swift */; };
+		4F7D80F2348490BCB6461854 /* PTPTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B5125D7273AF22C0C88D16B /* PTPTypes.swift */; };
+		7B4C12173E261F9FD2883E01 /* SonyCameraSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53562C033543AD1FD8FA265F /* SonyCameraSession.swift */; };
+		80654A6C63B862EF142709E0 /* PropertyPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C2A6EA419948284142129FA /* PropertyPickerSheet.swift */; };
+		8CF03BCCD504808E1B6F5003 /* SonyObjectInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 487DD11A7A6BE5EADA1C326C /* SonyObjectInfo.swift */; };
+		A650FBED3BF2129200A2022E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60F7969D1A3F86B14A92D0EB /* Theme.swift */; };
+		BB074FCB4C1F281D8D81EC8D /* PropertiesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39131082234A68460CD9FA0 /* PropertiesView.swift */; };
+		C3FDA273857E6FE9CD4D48AC /* AlphaRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C2E8ABE824363314594F0C /* AlphaRemoteApp.swift */; };
+		CC201E87739B199E8CB4A864 /* CameraStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5D145D2DD8F0DB2160789D5 /* CameraStore.swift */; };
+		DD1CCDB8BCFF359625909721 /* PTPIPConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F457290C7BC4477E558CF15A /* PTPIPConnection.swift */; };
+		F282DB3871DA310059F67B41 /* RemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B63E0896B655CE42BF830B21 /* RemoteView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00897DEA3BC28B9E85A11402 /* PTPDeviceInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PTPDeviceInfo.swift; sourceTree = "<group>"; };
+		0135FFFBA2F1D27A38BC03D6 /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaver.swift; sourceTree = "<group>"; };
+		02D581875FF807ECD3AB8897 /* SonyProperty.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SonyProperty.swift; sourceTree = "<group>"; };
+		05C2E8ABE824363314594F0C /* AlphaRemoteApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AlphaRemoteApp.swift; sourceTree = "<group>"; };
+		0C2A6EA419948284142129FA /* PropertyPickerSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PropertyPickerSheet.swift; sourceTree = "<group>"; };
+		2F98E4F6FC238E15F0163BAC /* LogView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
+		487DD11A7A6BE5EADA1C326C /* SonyObjectInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SonyObjectInfo.swift; sourceTree = "<group>"; };
+		4DE6508DE498DBE626A3146E /* AlphaRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlphaRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		53562C033543AD1FD8FA265F /* SonyCameraSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SonyCameraSession.swift; sourceTree = "<group>"; };
+		60F7969D1A3F86B14A92D0EB /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		7A66CF8DCFAD7D0241AB378A /* ConnectView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		7B5125D7273AF22C0C88D16B /* PTPTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PTPTypes.swift; sourceTree = "<group>"; };
+		8518D32C2AB60A9FA25F309B /* GalleryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		A9A94152D3D9492E605098D3 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B63E0896B655CE42BF830B21 /* RemoteView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RemoteView.swift; sourceTree = "<group>"; };
+		D39131082234A68460CD9FA0 /* PropertiesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PropertiesView.swift; sourceTree = "<group>"; };
+		F457290C7BC4477E558CF15A /* PTPIPConnection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PTPIPConnection.swift; sourceTree = "<group>"; };
+		F5D145D2DD8F0DB2160789D5 /* CameraStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CameraStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AF454F1E6F912CFE388717E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11B07AE979A368A66D75E975 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		32A2A71AB7336E17A37183F1 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				60F7969D1A3F86B14A92D0EB /* Theme.swift */,
+				7A66CF8DCFAD7D0241AB378A /* ConnectView.swift */,
+				B63E0896B655CE42BF830B21 /* RemoteView.swift */,
+				0C2A6EA419948284142129FA /* PropertyPickerSheet.swift */,
+				8518D32C2AB60A9FA25F309B /* GalleryView.swift */,
+				D39131082234A68460CD9FA0 /* PropertiesView.swift */,
+				2F98E4F6FC238E15F0163BAC /* LogView.swift */,
+			);
+			name = UI;
+			path = UI;
+			sourceTree = "<group>";
+		};
+		92381F779F989D3070FE3836 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DE6508DE498DBE626A3146E /* AlphaRemote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAABB4024F49ABD540DE861C = {
+			isa = PBXGroup;
+			children = (
+				92381F779F989D3070FE3836 /* Products */,
+				11B07AE979A368A66D75E975 /* Frameworks */,
+				E02E6239B5A40226D29DF666 /* AlphaRemote */,
+			);
+			sourceTree = "<group>";
+		};
+		DD50C6395E235222880F9788 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7B5125D7273AF22C0C88D16B /* PTPTypes.swift */,
+				F457290C7BC4477E558CF15A /* PTPIPConnection.swift */,
+				00897DEA3BC28B9E85A11402 /* PTPDeviceInfo.swift */,
+				02D581875FF807ECD3AB8897 /* SonyProperty.swift */,
+				487DD11A7A6BE5EADA1C326C /* SonyObjectInfo.swift */,
+				53562C033543AD1FD8FA265F /* SonyCameraSession.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E02E6239B5A40226D29DF666 /* AlphaRemote */ = {
+			isa = PBXGroup;
+			children = (
+				05C2E8ABE824363314594F0C /* AlphaRemoteApp.swift */,
+				F5D145D2DD8F0DB2160789D5 /* CameraStore.swift */,
+				0135FFFBA2F1D27A38BC03D6 /* PhotoLibrarySaver.swift */,
+				DD50C6395E235222880F9788 /* Core */,
+				32A2A71AB7336E17A37183F1 /* UI */,
+				A9A94152D3D9492E605098D3 /* Assets.xcassets */,
+			);
+			name = AlphaRemote;
+			path = AlphaRemote;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E9D93ADA87D91E1EF19F261 /* AlphaRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1ED59AB3051F10ED0B1B062B /* Build configuration list for PBXNativeTarget "AlphaRemote" */;
+			buildPhases = (
+				E87350852BCE2B6D5C24A23B /* Sources */,
+				1AF454F1E6F912CFE388717E /* Frameworks */,
+				30779408A8A35218C0E83798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlphaRemote;
+			productName = AlphaRemote;
+			productReference = 4DE6508DE498DBE626A3146E /* AlphaRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE66EFA357946DC5DB737FE7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 47EC665608BA036F665E6D23 /* Build configuration list for PBXProject "AlphaRemote" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AAABB4024F49ABD540DE861C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 92381F779F989D3070FE3836 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E9D93ADA87D91E1EF19F261 /* AlphaRemote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		30779408A8A35218C0E83798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4799AD44617DA37D21A4D3D2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E87350852BCE2B6D5C24A23B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3FDA273857E6FE9CD4D48AC /* AlphaRemoteApp.swift in Sources */,
+				CC201E87739B199E8CB4A864 /* CameraStore.swift in Sources */,
+				2E84720A1F96917B72985F80 /* PhotoLibrarySaver.swift in Sources */,
+				4F7D80F2348490BCB6461854 /* PTPTypes.swift in Sources */,
+				DD1CCDB8BCFF359625909721 /* PTPIPConnection.swift in Sources */,
+				4F03BE18CDA4A3C15BEE4DA2 /* PTPDeviceInfo.swift in Sources */,
+				2706F9BC94659027CBA4C815 /* SonyProperty.swift in Sources */,
+				8CF03BCCD504808E1B6F5003 /* SonyObjectInfo.swift in Sources */,
+				7B4C12173E261F9FD2883E01 /* SonyCameraSession.swift in Sources */,
+				A650FBED3BF2129200A2022E /* Theme.swift in Sources */,
+				044EBBBE9102CAFAA3B07F8D /* ConnectView.swift in Sources */,
+				F282DB3871DA310059F67B41 /* RemoteView.swift in Sources */,
+				80654A6C63B862EF142709E0 /* PropertyPickerSheet.swift in Sources */,
+				043CB3A6E8E1541BEB0C5973 /* GalleryView.swift in Sources */,
+				BB074FCB4C1F281D8D81EC8D /* PropertiesView.swift in Sources */,
+				058A346B18E80FAD5D42D56B /* LogView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8282A4D07FE5A3B59ACBEC96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C6B5625811191C00BB1B4417 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Alpha Remote";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Alpha Remote 需要访问本地网络，以便通过 Wi‑Fi 直连索尼相机，进行遥控拍摄和照片传输。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Alpha Remote 需要把从相机传输过来的照片保存到你的相册。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Alpha Remote 需要访问相册，以便把从相机传输的照片保存到你的相册。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuweilin.AlphaRemote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D7BC48EE316C31052DABC221 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F2A641D1C7F55EEEBE9352DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Alpha Remote";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Alpha Remote 需要访问本地网络，以便通过 Wi‑Fi 直连索尼相机，进行遥控拍摄和照片传输。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Alpha Remote 需要把从相机传输过来的照片保存到你的相册。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Alpha Remote 需要访问相册，以便把从相机传输的照片保存到你的相册。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuweilin.AlphaRemote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1ED59AB3051F10ED0B1B062B /* Build configuration list for PBXNativeTarget "AlphaRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6B5625811191C00BB1B4417 /* Release */,
+				F2A641D1C7F55EEEBE9352DE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		47EC665608BA036F665E6D23 /* Build configuration list for PBXProject "AlphaRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7BC48EE316C31052DABC221 /* Debug */,
+				8282A4D07FE5A3B59ACBEC96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FE66EFA357946DC5DB737FE7 /* Project object */;
+}

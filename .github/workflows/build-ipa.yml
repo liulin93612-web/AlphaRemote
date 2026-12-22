@@ -1,0 +1,65 @@
+name: Build unsigned IPA
+
+# 没有 Xcode 的电脑：把本目录推到 GitHub 仓库，Actions 会用 GitHub 提供的 macOS 云端机器
+# （自带 Xcode 和 iOS SDK）编译出未签名 IPA，在 Actions 页面下载后交给 SideStore / AltStore / 爱思助手签名安装。
+
+on:
+  workflow_dispatch: {}      # 在 Actions 页面点 “Run workflow” 手动触发
+  push:
+    branches: [main, master]
+    paths:
+      - 'AlphaRemote/**'
+      - 'AlphaRemote.xcodeproj/**'
+      - '.github/workflows/build-ipa.yml'
+
+jobs:
+  build-ipa:
+    name: Build AlphaRemote (unsigned IPA)
+    runs-on: macos-15
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode / SDK version
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+
+      - name: Archive (Release, no code signing)
+        run: |
+          xcodebuild \
+            -project AlphaRemote.xcodeproj \
+            -scheme AlphaRemote \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/AlphaRemote.xcarchive" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            archive
+
+      - name: Package Payload into unsigned IPA
+        run: |
+          set -euo pipefail
+          APP="$RUNNER_TEMP/AlphaRemote.xcarchive/Products/Applications/AlphaRemote.app"
+          test -d "$APP"
+          rm -rf "$RUNNER_TEMP/stage"
+          mkdir -p "$RUNNER_TEMP/stage/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/stage/Payload/"
+          cd "$RUNNER_TEMP/stage"
+          zip -qr -X "$GITHUB_WORKSPACE/AlphaRemote-unsigned.ipa" Payload
+          echo "---- IPA 内容（节选）----"
+          ls -lh "$GITHUB_WORKSPACE/AlphaRemote-unsigned.ipa"
+          unzip -l "$GITHUB_WORKSPACE/AlphaRemote-unsigned.ipa" | grep -E "Payload/[^/]+\.app/(Info\.plist|AlphaRemote|Assets\.car)" || true
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AlphaRemote-unsigned-ipa
+          path: AlphaRemote-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
