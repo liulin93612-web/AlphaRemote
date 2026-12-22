@@ -64,11 +64,14 @@ AlphaRemote/
    git push -u origin main
    ```
 
-2. 推送后仓库 **Actions** 页会自动运行 `Build unsigned IPA`（也可以点进工作流 → **Run workflow** 手动触发）。流程：GitHub 提供的 `macos-15` 云端机器（自带 Xcode 和 iOS SDK）→ `xcodebuild archive`（`CODE_SIGNING_ALLOWED=NO`，不签名）→ 把 `Payload/AlphaRemote.app` 打成 `AlphaRemote-unsigned.ipa`。
-3. 等 3–6 分钟，在运行记录页面底部 **Artifacts** 下载 `AlphaRemote-unsigned-ipa.zip`，解压得到 `AlphaRemote-unsigned.ipa`。
+2. 推送后仓库 **Actions** 页会自动运行 `Build unsigned IPA`（也可以点进工作流 → **Run workflow** 手动触发）。流程：GitHub 提供的 macOS 云端机器（自带 Xcode 和 iOS SDK）→ `xcodebuild archive`（`CODE_SIGNING_ALLOWED=NO`，不签名）→ 把 `Payload/AlphaRemote.app` 打成 `AlphaRemote-unsigned.ipa`。
+3. 等 5–15 分钟（见下方运行器说明，免费账号的 macOS 队列可能需要等待），在运行记录页面最下方 **Artifacts** 下载 `AlphaRemote-unsigned-ipa.zip`，解压得到 `AlphaRemote-unsigned.ipa`。
 4. 用现成工具自签安装：**SideStore / AltStore**（导入 IPA，用你的 Apple ID 签名，7 天自动续签），或 **爱思助手 / iLoader**（工具箱 → IPA 签名 / 安装）。不需要付费开发者账号。
 
-> `macos-15` 运行器自带 Xcode 16.x 与 iOS SDK，满足本工程 iOS 16.0 部署目标；若 GitHub 以后下线该镜像，把 workflow 里的 `runs-on: macos-15` 换成 `macos-14` 或更新的镜像即可。
+> **运行器说明（2026-12 实测）**
+> - GitHub Free 的**私有**仓库**不能**用 arm64 的 macOS 运行器：`macos-15` / `macos-14` 会报 `The configuration 'macos-14-arm64-us-default' is not supported`，排队 15 分钟后被自动取消。所以工作流默认用的是 x64 的 `runs-on: macos-15-intel`（`macos-13` 也可以），缺点是免费队列有时要等较久。
+> - 如果仓库是**公开**的，可以把 `runs-on` 改回 `macos-15`（arm64，通常几分钟内就编完）。代码公开前请自行确认没有不想公开的内容（本工程不含任何密钥）。
+> - 无论哪个运行器，都自带 Xcode 16.x 与 iOS SDK，满足本工程 iOS 16.0 部署目标。
 
 ### 2.2 方式 B：本地 Mac + Xcode
 
