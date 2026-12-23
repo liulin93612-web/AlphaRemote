@@ -18,8 +18,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # arm64 与 x64 两个 macOS 运行器池同时排队，谁先分配到机器谁先出 IPA（公开仓库不消耗免费额度）
-        runner: [macos-15, macos-15-intel]
+        # arm64 与 x64 的多个 macOS 运行器池同时排队，谁先分配到机器谁先出 IPA（公开仓库不消耗免费额度）
+        runner: [macos-15, macos-14, macos-15-intel, macos-13]
     # 运行器说明（2026-12 实测）：
     #   · 公开仓库可以直接用 GitHub 官方的 macOS arm64 运行器（macos-15，自带 Xcode 16.x 与 iOS SDK）；
     #   · 若改回私有仓库，GitHub Free 不支持 arm64 macOS 运行器（报
